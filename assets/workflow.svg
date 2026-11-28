@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">개발 워크플로우 (Development Workflow)</title>
+  <desc id="wf-desc">질문하고, 노트북에서 만들고, 엄격하게 측정하며, 실전 배포로 개선합니다.</desc>
+  <defs>
+    <linearGradient id="wf-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="24" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <text x="55" y="44" fill="#f8fafc" font-size="20" font-weight="800">MY ENGINEERING WORKFLOW</text>
+    <text x="55" y="68" fill="#94a3b8" font-size="13">단일 노트북 환경에서 연구 가설 검증부터 실전 배포까지 이어지는 4단계 루프</text>
+  </g>
+
+  <!-- Track Line -->
+  <path d="M190 142H1010" stroke="#334155" stroke-width="3" stroke-dasharray="6 8"/>
+
+  <!-- 4 Steps -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" text-anchor="middle">
+    <!-- Step 1 -->
+    <g transform="translate(190 142)">
+      <circle r="32" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="2.5"/>
+      <text y="7" fill="#c084fc" font-size="20" font-weight="800">01</text>
+      <text y="52" fill="#ffffff" font-size="15" font-weight="700">RESEARCH</text>
+      <text y="69" fill="#94a3b8" font-size="12">가설 설정 &amp; 구조 탐구</text>
+    </g>
+
+    <!-- Step 2 -->
+    <g transform="translate(460 142)">
+      <circle r="32" fill="#083344" stroke="#06b6d4" stroke-width="2.5"/>
+      <text y="7" fill="#67e8f9" font-size="20" font-weight="800">02</text>
+      <text y="52" fill="#ffffff" font-size="15" font-weight="700">BUILD ON LAPTOP</text>
+      <text y="69" fill="#94a3b8" font-size="12">단일 노트북 네이티브 구현</text>
+    </g>
+
+    <!-- Step 3 -->
+    <g transform="translate(730 142)">
+      <circle r="32" fill="#064e3b" stroke="#10b981" stroke-width="2.5"/>
+      <text y="7" fill="#6ee7b7" font-size="20" font-weight="800">03</text>
+      <text y="52" fill="#ffffff" font-size="15" font-weight="700">MEASURE &amp; VERIFY</text>
+      <text y="69" fill="#94a3b8" font-size="12">손실·VRAM·재현성 검증</text>
+    </g>
+
+    <!-- Step 4 -->
+    <g transform="translate(1000 142)">
+      <circle r="32" fill="#451a03" stroke="#f59e0b" stroke-width="2.5"/>
+      <text y="7" fill="#fbbf24" font-size="20" font-weight="800">04</text>
+      <text y="52" fill="#ffffff" font-size="15" font-weight="700">DEPLOY (HANOK)</text>
+      <text y="69" fill="#94a3b8" font-size="12">GGUF·Ollama 실전 배포</text>
+    </g>
+  </g>
+</svg>

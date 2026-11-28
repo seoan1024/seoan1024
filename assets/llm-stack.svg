@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Hanok LLM - Modular &amp; Deployment-Ready Stack</title>
+  <desc id="stack-desc">Built on Korean-llm research: Model, Data, Training, Optimization, Inference and Deployment modules executed on a laptop environment.</desc>
+  <defs>
+    <linearGradient id="stack-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="box-grad1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1e1b4b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="box-grad2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#083344"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="box-grad3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#064e3b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .flow-line { stroke-dasharray: 6 8; animation: move-flow 8s linear infinite; }
+      }
+      @keyframes move-flow { to { stroke-dashoffset: -56; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="620" rx="24" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Top Title -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <text x="55" y="52" font-size="25" font-weight="800" fill="#f8fafc">HANOK LLM / MODULAR &amp; DEPLOYMENT STACK</text>
+    <text x="55" y="80" font-size="14" fill="#94a3b8">Korean-llm 연구 기반 ➔ 실전 배포(GGUF·Ollama)를 위해 모듈화된 네이티브 PyTorch LLM 스택</text>
+  </g>
+
+  <!-- 3 Top Cards: MODEL, DATA, TRAINING -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <!-- MODEL -->
+    <g transform="translate(60 114)">
+      <rect width="330" height="136" rx="16" fill="url(#box-grad1)" stroke="#8b5cf6" stroke-width="1.8"/>
+      <rect x="20" y="18" width="70" height="22" rx="11" fill="#4c1d95"/>
+      <text x="55" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#ddd6fe">MODEL</text>
+      <text x="20" y="66" font-size="20" font-weight="800" fill="#ffffff">Decoder Transformer</text>
+      <text x="20" y="94" font-size="13" fill="#cbd5e1">RMSNorm · RoPE · SwiGLU</text>
+      <text x="20" y="116" font-size="12" fill="#94a3b8">Tied Embeddings · KV Cache</text>
+    </g>
+
+    <!-- DATA -->
+    <g transform="translate(435 114)">
+      <rect width="330" height="136" rx="16" fill="url(#box-grad2)" stroke="#06b6d4" stroke-width="1.8"/>
+      <rect x="20" y="18" width="60" height="22" rx="11" fill="#164e63"/>
+      <text x="50" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#a5f3fc">DATA</text>
+      <text x="20" y="66" font-size="20" font-weight="800" fill="#ffffff">Dataset Pipeline</text>
+      <text x="20" y="94" font-size="13" fill="#cbd5e1">Parquet 캐싱 · 전처리 · 토큰화</text>
+      <text x="20" y="116" font-size="12" fill="#94a3b8">Pretrain &amp; Response-only SFT Masking</text>
+    </g>
+
+    <!-- TRAINING -->
+    <g transform="translate(810 114)">
+      <rect width="330" height="136" rx="16" fill="url(#box-grad3)" stroke="#10b981" stroke-width="1.8"/>
+      <rect x="20" y="18" width="88" height="22" rx="11" fill="#065f46"/>
+      <text x="64" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#a7f3d0">TRAINING</text>
+      <text x="20" y="66" font-size="20" font-weight="800" fill="#ffffff">Train &amp; Checkpoint</text>
+      <text x="20" y="94" font-size="13" fill="#cbd5e1">사전학습 &amp; 지도 미세조정(SFT)</text>
+      <text x="20" y="116" font-size="12" fill="#94a3b8">체크포인트 복구 · 무손실 복원 지원</text>
+    </g>
+
+    <!-- Connectors -->
+    <path class="flow-line" d="M390 182h45M765 182h45" stroke="url(#stack-grad)" stroke-width="2.5"/>
+
+    <!-- 2 Bottom Big Cards: EFFICIENCY (LAPTOP) & DEPLOYMENT -->
+    <!-- Laptop Efficiency -->
+    <g transform="translate(60 286)">
+      <rect width="515" height="240" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+      <rect x="24" y="20" width="168" height="24" rx="12" fill="#1e293b" stroke="#64748b"/>
+      <text x="108" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#a5b4fc">LAPTOP OPTIMIZATION</text>
+      
+      <text x="24" y="76" font-size="20" font-weight="800" fill="#f8fafc">노트북 24GB VRAM 최적화</text>
+      <text x="24" y="108" font-size="14" fill="#cbd5e1">• BF16 Autocast (RTX 5090 텐서코어 활용)</text>
+      <text x="24" y="136" font-size="14" fill="#cbd5e1">• Gradient Checkpointing (중간 활성값 메모리 최소화)</text>
+      <text x="24" y="164" font-size="14" fill="#cbd5e1">• 8-bit AdamW / 옵티마이저 메모리 다이어트</text>
+      <text x="24" y="192" font-size="14" fill="#cbd5e1">• 학습 메모리 23GB ➔ 10GB 미만 감축 달성</text>
+      
+      <text x="24" y="222" font-size="12" fill="#64748b">모든 튜닝과 테스트는 단일 노트북 로컬 환경에서 검증</text>
+    </g>
+
+    <!-- Deployment & Serving -->
+    <g transform="translate(625 286)">
+      <rect width="515" height="240" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+      <rect x="24" y="20" width="160" height="24" rx="12" fill="#1e293b" stroke="#0891b2"/>
+      <text x="104" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#67e8f9">DEPLOYMENT &amp; SERVING</text>
+      
+      <text x="24" y="76" font-size="20" font-weight="800" fill="#f8fafc">연구 성과 기반 실전 배포</text>
+      <text x="24" y="108" font-size="14" fill="#cbd5e1">• KV Cache 가속 오토리그레시브 텍스트 생성</text>
+      <text x="24" y="136" font-size="14" fill="#cbd5e1">• Hugging Face / Transformers 번들 호환 변환</text>
+      <text x="24" y="164" font-size="14" fill="#cbd5e1">• GGUF 양자화 &amp; Ollama 연동 로컬 서비스 배포</text>
+      <text x="24" y="192" font-size="14" fill="#cbd5e1">• Perplexity 측정 및 정량 평가 파이프라인</text>
+      
+      <text x="24" y="222" font-size="12" fill="#64748b">연구용에서 끝내지 않고 실전에서 사용 가능한 배포 지향 프로젝트</text>
+    </g>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="600" y="580" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#64748b">
+    Korean-llm의 기초 연구를 모듈화하여, 단일 노트북에서 실전 배포(Deploy)까지 원활히 이어지도록 설계되었습니다.
+  </text>
+</svg>

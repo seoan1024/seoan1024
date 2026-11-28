@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="hw-title hw-desc">
+  <title id="hw-title">All-in-One Laptop Development Environment</title>
+  <desc id="hw-desc">Every step from research to training and deployment is conducted on a single high-performance laptop.</desc>
+  <defs>
+    <linearGradient id="hw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#071927"/>
+    </linearGradient>
+    <linearGradient id="hw-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="hw-glow"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1200" height="250" rx="24" fill="url(#hw-bg)" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="1080" cy="50" r="90" fill="#22d3ee" opacity=".08" filter="url(#hw-glow)"/>
+  <circle cx="150" cy="200" r="100" fill="#8b5cf6" opacity=".08" filter="url(#hw-glow)"/>
+
+  <!-- Header -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <rect x="52" y="32" width="186" height="26" rx="13" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="145" y="49" text-anchor="middle" font-size="12" font-weight="700" fill="#a5b4fc" letter-spacing="1">LAPTOP-NATIVE STACK</text>
+    
+    <text x="52" y="85" fill="#f8fafc" font-size="22" font-weight="800">ALL-IN-ONE LAPTOP WORKSTATION</text>
+    <text x="52" y="108" fill="#38bdf8" font-size="14" font-weight="600">모든 과정(데이터 준비 · 1B 사전학습 · SFT · 최적화 · 배포)은 단일 노트북 환경에서 완결합니다.</text>
+  </g>
+
+  <!-- Flow Line -->
+  <path d="M290 180H330M570 180H610M850 180H890" stroke="#475569" stroke-width="2.5" stroke-dasharray="4 4"/>
+
+  <!-- Hardware Cards -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" text-anchor="middle">
+    <!-- GPU -->
+    <g transform="translate(170 180)">
+      <rect x="-115" y="-45" width="230" height="88" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="1.8"/>
+      <text y="-18" fill="#67e8f9" font-size="13" font-weight="800" letter-spacing="1">GPU · 24GB VRAM</text>
+      <text y="5" fill="#ffffff" font-size="16" font-weight="700">RTX 5090 Laptop</text>
+      <text y="26" fill="#94a3b8" font-size="12">24GB GDDR7 · 1B 학습 &amp; 서빙</text>
+    </g>
+
+    <!-- CPU / RAM -->
+    <g transform="translate(450 180)">
+      <rect x="-115" y="-45" width="230" height="88" rx="14" fill="#0f172a" stroke="#c084fc" stroke-width="1.8"/>
+      <text y="-18" fill="#c084fc" font-size="13" font-weight="800" letter-spacing="1">CPU &amp; SYSTEM MEMORY</text>
+      <text y="5" fill="#ffffff" font-size="16" font-weight="700">Core Ultra 9 275HX</text>
+      <text y="26" fill="#94a3b8" font-size="12">24 Cores · 64GB System RAM</text>
+    </g>
+
+    <!-- RUNTIME -->
+    <g transform="translate(730 180)">
+      <rect x="-115" y="-45" width="230" height="88" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="1.8"/>
+      <text y="-18" fill="#34d399" font-size="13" font-weight="800" letter-spacing="1">RUNTIME &amp; ENVIRONMENT</text>
+      <text y="5" fill="#ffffff" font-size="16" font-weight="700">Windows + CUDA 12.1</text>
+      <text y="26" fill="#94a3b8" font-size="12">PyTorch 2.4 · Flash-Attn/BF16</text>
+    </g>
+
+    <!-- SCOPE -->
+    <g transform="translate(1010 180)">
+      <rect x="-115" y="-45" width="230" height="88" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-width="1.8"/>
+      <text y="-18" fill="#fbbf24" font-size="13" font-weight="800" letter-spacing="1">PROCESS ON LAPTOP</text>
+      <text y="5" fill="#ffffff" font-size="16" font-weight="700">전 과정 노트북 완결</text>
+      <text y="26" fill="#94a3b8" font-size="12">R&amp;D ➔ 1B 학습 ➔ 배포(GGUF)</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="roadmap-title roadmap-desc">
+  <title id="roadmap-title">서안(Seoan)의 개발 로드맵 — 중2의 원대한 도전</title>
+  <desc id="roadmap-desc">Hanok LLM 마무리부터 KoLoRA 고사양 파인튜닝, 멀티모달·독자 토크나이저·Tool Calling, 그리고 새로운 모델 구조 논문 발표까지</desc>
+  <defs>
+    <linearGradient id="roadmap-line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="0.33" stop-color="#06b6d4"/>
+      <stop offset="0.66" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="rm-glow"><feGaussianBlur stdDeviation="16"/></filter>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .flow-anim { stroke-dasharray: 6 8; animation: move-road 10s linear infinite; }
+      }
+      @keyframes move-road { to { stroke-dashoffset: -56; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" rx="24" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <rect x="55" y="30" width="190" height="26" rx="13" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.2"/>
+    <text x="150" y="47" text-anchor="middle" font-size="12" font-weight="700" fill="#a5b4fc" letter-spacing="1">FUTURE ROADMAP</text>
+    
+    <text x="55" y="85" font-size="24" font-weight="800" fill="#f8fafc">NEXT GOALS &amp; MILESTONES</text>
+    <text x="55" y="110" font-size="14" fill="#38bdf8" font-weight="600">중학교 2학년 개발자의 원대한 비전 — "이 나이에도 호기심과 실행력으로 할 수 있는 게 많습니다."</text>
+  </g>
+
+  <!-- Central Track -->
+  <path d="M160 215H1040" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <path class="flow-anim" d="M160 215H1040" stroke="url(#roadmap-line)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- 4 Step Cards -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <!-- Step 1: Hanok LLM 마무리 -->
+    <g transform="translate(55 140)">
+      <rect width="255" height="195" rx="16" fill="#111827" stroke="#8b5cf6" stroke-width="1.6"/>
+      <circle cx="28" cy="28" r="14" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="1.5"/>
+      <text x="28" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#c084fc">01</text>
+      <text x="50" y="32" font-size="11" font-weight="800" fill="#a78bfa">NOW FINISHING</text>
+      
+      <text x="20" y="70" font-size="19" font-weight="800" fill="#ffffff">Hanok LLM 마무리</text>
+      <text x="20" y="98" font-size="13" fill="#cbd5e1">배포 파이프라인 안정화</text>
+      <text x="20" y="120" font-size="13" fill="#cbd5e1">Ollama · GGUF 서빙 완성</text>
+      <text x="20" y="158" font-size="12" font-weight="700" fill="#a78bfa">✓ 연구 기반 배포 완성</text>
+    </g>
+
+    <!-- Step 2: KoLoRA 프로젝트 -->
+    <g transform="translate(345 140)">
+      <rect width="255" height="195" rx="16" fill="#111827" stroke="#06b6d4" stroke-width="1.6"/>
+      <circle cx="28" cy="28" r="14" fill="#083344" stroke="#06b6d4" stroke-width="1.5"/>
+      <text x="28" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#67e8f9">02</text>
+      <text x="50" y="32" font-size="11" font-weight="800" fill="#67e8f9">NEXT PROJECT</text>
+      
+      <text x="20" y="70" font-size="19" font-weight="800" fill="#ffffff">KoLoRA 프로젝트</text>
+      <text x="20" y="98" font-size="13" fill="#cbd5e1">오픈소스 고사양 모델 대상</text>
+      <text x="20" y="120" font-size="13" fill="#cbd5e1">한국어 정밀 LoRA 파인튜닝</text>
+      <text x="20" y="158" font-size="12" font-weight="700" fill="#38bdf8">★ 고성능 모델 특화 튜닝</text>
+    </g>
+
+    <!-- Step 3: 고급 AI 기술 확장 -->
+    <g transform="translate(635 140)">
+      <rect width="255" height="195" rx="16" fill="#111827" stroke="#10b981" stroke-width="1.6"/>
+      <circle cx="28" cy="28" r="14" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+      <text x="28" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#6ee7b7">03</text>
+      <text x="50" y="32" font-size="11" font-weight="800" fill="#34d399">ADVANCED AI</text>
+      
+      <text x="20" y="70" font-size="19" font-weight="800" fill="#ffffff">멀티모달 &amp; 도구 활용</text>
+      <text x="20" y="98" font-size="13" fill="#cbd5e1">독자 한국어 토크나이저 개발</text>
+      <text x="20" y="120" font-size="13" fill="#cbd5e1">Vision 통합 &amp; Tool Calling</text>
+      <text x="20" y="158" font-size="12" font-weight="700" fill="#34d399">★ 에이전틱 &amp; 시각 확장</text>
+    </g>
+
+    <!-- Step 4: 독자 아키텍처 및 논문 작성 -->
+    <g transform="translate(925 140)">
+      <rect width="220" height="195" rx="16" fill="#111827" stroke="#f59e0b" stroke-width="1.6"/>
+      <circle cx="28" cy="28" r="14" fill="#451a03" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="28" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#fbbf24">04</text>
+      <text x="50" y="32" font-size="11" font-weight="800" fill="#fbbf24">ULTIMATE GOAL</text>
+      
+      <text x="20" y="70" font-size="19" font-weight="800" fill="#ffffff">새 모델 구조 &amp; 논문</text>
+      <text x="20" y="98" font-size="13" fill="#cbd5e1">독자적 신경망 구조 연구</text>
+      <text x="20" y="120" font-size="13" fill="#cbd5e1">AI 학술 논문 집필 및 발표</text>
+      <text x="20" y="158" font-size="12" font-weight="700" fill="#fbbf24">🏆 학술 연구 논문 발표</text>
+    </g>
+  </g>
+
+  <!-- Bottom Message -->
+  <text x="600" y="370" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#94a3b8">
+    💻 모든 연구와 튜닝은 단일 고성능 노트북에서 직접 검증하며, 한계를 스스로 규정하지 않고 나아갑니다.
+  </text>
+</svg>

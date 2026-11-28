@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="journey-title journey-desc">
+  <title id="journey-title">Korean-llm (연구용) 에서 Hanok LLM (배포용) 으로의 여정</title>
+  <desc id="journey-desc">한국어 LLM 메커니즘을 규명한 Korean-llm 연구를 기반으로 실전 배포용 Hanok LLM으로 발전시켰으며, 모든 과정은 단일 노트북에서 진행됩니다.</desc>
+  <defs>
+    <linearGradient id="journey-line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="j-glow"><feGaussianBlur stdDeviation="14"/></filter>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .j-flow { stroke-dasharray: 10 12; animation: flow-j 14s linear infinite; }
+        .j-badge { animation: pulse 3s ease-in-out infinite alternate; }
+      }
+      @keyframes flow-j { to { stroke-dashoffset: -88; } }
+      @keyframes pulse { to { stroke-opacity: .4; } }
+    </style>
+  </defs>
+  <rect width="1200" height="350" rx="24" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Top Title -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <text x="52" y="52" font-size="24" font-weight="800" fill="#f8fafc">PROJECT EVOLUTION &amp; JOURNEY</text>
+    <text x="52" y="80" font-size="14" fill="#94a3b8">Korean-llm(연구용) 탐구 기반 ➔ Hanok LLM(배포용) 구축 · 모든 과정은 단일 노트북 환경에서 진행</text>
+  </g>
+
+  <!-- Central track line -->
+  <path d="M140 170H1060" stroke="#1e293b" stroke-width="8" stroke-linecap="round"/>
+  <path class="j-flow" d="M140 170H1060" stroke="url(#journey-line)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 4 Milestones -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+    <!-- Step 1: Korean-llm -->
+    <g transform="translate(180 170)">
+      <circle class="j-badge" r="28" fill="#111827" stroke="#8b5cf6" stroke-width="3.5"/>
+      <text y="6" text-anchor="middle" font-size="14" font-weight="800" fill="#c084fc">01</text>
+      
+      <rect x="-95" y="44" width="190" height="96" rx="12" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.2"/>
+      <text x="0" y="68" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">Korean-llm</text>
+      <text x="0" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#a78bfa">[연구용 프로젝트]</text>
+      <text x="0" y="108" text-anchor="middle" font-size="11" fill="#94a3b8">한국어 LLM 아키텍처 및</text>
+      <text x="0" y="125" text-anchor="middle" font-size="11" fill="#94a3b8">학습 메커니즘 집중 연구</text>
+    </g>
+
+    <!-- Step 2: Optimization -->
+    <g transform="translate(460 170)">
+      <circle class="j-badge" r="28" fill="#111827" stroke="#06b6d4" stroke-width="3.5"/>
+      <text y="6" text-anchor="middle" font-size="14" font-weight="800" fill="#67e8f9">02</text>
+      
+      <rect x="-95" y="44" width="190" height="96" rx="12" fill="#0f172a" stroke="#06b6d4" stroke-width="1.2"/>
+      <text x="0" y="68" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">노트북 최적화</text>
+      <text x="0" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#38bdf8">[24GB VRAM 최적화]</text>
+      <text x="0" y="108" text-anchor="middle" font-size="11" fill="#94a3b8">노트북 단일 GPU 한계 돌파</text>
+      <text x="0" y="125" text-anchor="middle" font-size="11" fill="#94a3b8">23GB ➔ 10GB 미만 감축</text>
+    </g>
+
+    <!-- Step 3: Modular Architecture -->
+    <g transform="translate(740 170)">
+      <circle class="j-badge" r="28" fill="#111827" stroke="#10b981" stroke-width="3.5"/>
+      <text y="6" text-anchor="middle" font-size="14" font-weight="800" fill="#6ee7b7">03</text>
+      
+      <rect x="-95" y="44" width="190" height="96" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.2"/>
+      <text x="0" y="68" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">모듈화 &amp; 재현성</text>
+      <text x="0" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#34d399">[시스템 엔지니어링]</text>
+      <text x="0" y="108" text-anchor="middle" font-size="11" fill="#94a3b8">Model·Data·Train 분리</text>
+      <text x="0" y="125" text-anchor="middle" font-size="11" fill="#94a3b8">엄격한 검증 및 파이프라인</text>
+    </g>
+
+    <!-- Step 4: Hanok LLM -->
+    <g transform="translate(1020 170)">
+      <circle class="j-badge" r="30" fill="#0f172a" stroke="#f59e0b" stroke-width="4"/>
+      <text y="6" text-anchor="middle" font-size="15" font-weight="800" fill="#fbbf24">04</text>
+      
+      <rect x="-95" y="44" width="190" height="96" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.4"/>
+      <text x="0" y="68" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">Hanok LLM</text>
+      <text x="0" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">[연구 기반 배포용]</text>
+      <text x="0" y="108" text-anchor="middle" font-size="11" fill="#94a3b8">연구 성과 집대성 스택</text>
+      <text x="0" y="125" text-anchor="middle" font-size="11" fill="#94a3b8">GGUF · Ollama · 로컬 서빙</text>
+    </g>
+  </g>
+
+  <!-- Bottom Tag -->
+  <text x="600" y="328" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#64748b">
+    💻 모든 연구·실험·학습·평가·배포는 단 하나의 고성능 노트북(RTX 5090 Laptop 24GB)에서 직접 수행합니다.
+  </text>
+</svg>

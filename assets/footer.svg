@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">Keep Building, Keep Learning</title>
+  <desc id="ft-desc">Korean-llm 연구를 거쳐 Hanok LLM 배포까지, 단일 노트북으로 구축하는 AI 파이프라인</desc>
+  <defs>
+    <linearGradient id="ft-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="190" rx="24" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+  <path d="M40 145c180-60 270 30 440-15s275-50 420 0 200 20 300-6" fill="none" stroke="url(#ft-grad)" stroke-width="3" opacity=".6"/>
+  
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="74" font-size="28" font-weight="900" fill="#f8fafc">KEEP BUILDING, KEEP LEARNING</text>
+    <text x="600" y="104" font-size="14" fill="#94a3b8">Korean-llm(연구) ➔ Hanok LLM(배포) · 모든 과정은 단일 노트북에서 직접 구현하고 검증합니다.</text>
+    <circle cx="600" cy="145" r="6" fill="#06b6d4"/>
+    <circle cx="574" cy="145" r="4" fill="#8b5cf6"/>
+    <circle cx="626" cy="145" r="4" fill="#10b981"/>
+  </g>
+</svg>
