@@ -230,7 +230,7 @@ flowchart LR
 | 구분 | 하드웨어 / 소프트웨어 사양 | 용도 및 프로젝트 내 역할 |
 | :--- | :--- | :--- |
 | **GPU** | **NVIDIA GeForce RTX 5090 Laptop GPU (24GB GDDR7)** | 1B 파라미터 언어 모델 사전학습, SFT, 텐서코어 BF16 연산 및 로컬 서빙 |
-| **CPU** | **Intel Core Ultra 9 275HX (24코어: 8P + 16E / 32스레드)** | 대규모 텍스트 토큰화, Parquet 데이터셋 캐싱, 체크포인트 입출력 직렬화 |
+| **CPU** | **Intel Core Ultra 9 275HX (24코어: 8P + 16E / 24스레드)** | 대규모 텍스트 토큰화, Parquet 데이터셋 캐싱, 체크포인트 입출력 직렬화 |
 | **RAM** | **64GB DDR5 System Memory** | 데이터 전처리 버퍼, 캐시 메모리 및 OS/학습 프로세스 안정적 구동 |
 | **OS** | **Windows 11 (CUDA 12.1 Native)** | 로컬 파이프라인 구축 및 Windows 환경 최적화 |
 | **Framework** | **PyTorch 2.4.0 + CUDA** | 모델 정의, 분산 옵티마이저, 혼합 정밀도 학습 |
@@ -348,7 +348,7 @@ I am a 15-year-old student developer (8th grade / 중학교 2학년) in South Ko
 ### All-in-One Laptop Environment
 **Every stage of the engineering pipeline is conducted on a single high-performance laptop workstation:**
 - **GPU:** NVIDIA GeForce RTX 5090 Laptop GPU (24GB GDDR7 VRAM)
-- **CPU:** Intel Core Ultra 9 275HX (24 cores / 32 threads, 36MB Smart Cache)
+- **CPU:** Intel Core Ultra 9 275HX (24 cores / 24 threads, 36MB Smart Cache)
 - **RAM:** 64GB DDR5 System Memory
 - **OS / Runtime:** Windows 11, CUDA 12.1, PyTorch 2.4.0
 - **Optimization:** Lowered training VRAM from ~23GB to <10GB through BF16 autocast, gradient checkpointing, and 8-bit AdamW.
