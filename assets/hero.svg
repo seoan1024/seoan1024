@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">안녕하세요, 서안(Seoan)입니다</title>
-  <desc id="hero-desc">중학교 2학년 AI 개발자 서안입니다. Korean-llm 연구와 Hanok LLM 배포를 거쳐 KoLoRA, 그리고 독자 모델 구조 논문 발표까지 도전합니다.</desc>
+  <desc id="hero-desc">중학교 2학년 AI 개발자 서안입니다. Korean-llm 연구와 Hanok LLM 배포를 거쳐 KoLoRA, 그리고 NOVA-LM 기반 독자 모델 구조 논문 발표까지 도전합니다.</desc>
   <defs>
     <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#0b1020"/>
@@ -63,7 +63,7 @@
 
     <!-- Detailed Tagline -->
     <text x="70" y="202" font-size="15" fill="#cbd5e1">
-      Korean-llm(연구) ➔ Hanok LLM(배포) ➔ KoLoRA(파인튜닝) ➔ 독자 모델 구조 논문 발표를 향해 달립니다.
+      Korean-llm(연구) ➔ Hanok LLM(배포) ➔ KoLoRA(파인튜닝) ➔ NOVA-LM · 독자 모델 구조 논문을 향해 달립니다.
     </text>
 
     <!-- Hardware / Laptop Tag -->

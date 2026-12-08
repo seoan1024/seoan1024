@@ -58,8 +58,8 @@
 > [!IMPORTANT]
 > **핵심 프로젝트 및 개발 환경 요약**
 > - 🌐 **[Kyvo AI](https://kyvo-ai.vercel.app/)**: 대화로 문서·코드·표·슬라이드 등 6종 아티팩트를 실시간 생성·편집하는 **대화형 아티팩트 워크스페이스 풀스택 라이브 서비스 (Live Product)**입니다.
-> - 🚀 **[Hanok LLM](https://github.com/seoan1024/Hanok-LLM)**: `Korean-llm` 연구 성과를 바탕으로 모듈화와 경량화, GGUF/Ollama 로컬 서빙까지 완성한 **실전 배포용 프로젝트**입니다. (현재 Hugging Face에 [Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base) 및 [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta) 모델이 임시 업로드되어 테스트 중입니다.)
-> - 🌌 **[NOVA-LM](https://github.com/seoan1024/NOVA-LM)**: 물리학 산란 이론(S-Matrix), Woodbury 병렬 스캔, Flash Attention을 융합한 **독자 하이브리드 초경량(50M) 모델**로, 로드맵 4단계(독자 아키텍처 설계)의 개념 검증을 위해 **선행 테스트 구현**한 프로젝트입니다.
+> - 🚀 **[Hanok LLM](https://github.com/seoan1024/Hanok-LLM)**: `Korean-llm` 연구 성과를 바탕으로 모듈화와 경량화, GGUF/Ollama 로컬 서빙까지 완성한 **실전 배포용 프로젝트**입니다. (Hugging Face에 메인 모델 카드([Hanok-LLM](https://huggingface.co/seoan1024/Hanok-LLM))와 가중치 호환성 테스트용 임시 모델([Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base), [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta))이 공개되어 있습니다.)
+> - 🌌 **[NOVA-LM](https://github.com/seoan1024/NOVA-LM)**: 물리학 산란 이론(S-Matrix), Woodbury 병렬 스캔, Flash Attention을 융합한 **독자 하이브리드 언어 모델**로, 로드맵 4단계(독자 아키텍처 설계)의 개념 검증을 위해 **선행 테스트 구현**한 프로젝트입니다. ([Hugging Face](https://huggingface.co/seoan1024/NOVA-LM)에 초기 50M 버전의 코드·문서가 공개되어 있으며, 최신 코드에서는 **500M 규모로 스케일업**하여 고도화하고 있습니다.)
 > - 🔬 **[Korean-llm](https://github.com/seoan1024/Korean-llm)**: 한국어 언어 모델의 아키텍처와 학습 메커니즘을 탐구하기 위해 한동안 집중 제작한 **연구용 프로젝트**입니다.
 > - 💻 **단일 노트북 기반 파이프라인**: 데이터 준비부터 1B 모델 사전학습, SFT, 메모리 최적화, 배포까지 **모든 과정은 고성능 단일 노트북 환경에서 진행**합니다.
 
@@ -93,7 +93,7 @@
 대규모 언어 모델(LLM)을 연구하려면 거대한 클라우드 서버가 필요하다고 생각하기 쉽습니다. 저는 **단 하나의 고성능 노트북**을 개발 환경으로 삼아, 1B 파라미터 모델의 사전학습부터 VRAM 최적화, 경량화, 로컬 배포까지 하나의 파이프라인으로 직접 구축하고 있습니다.
 
 - **원리를 밑바닥부터 구현:** 단순히 라이브러리를 임포트하는 것이 아니라, 트랜스포머의 텐서 연산 흐름, 손실 함수, 역전파, KV-cache를 직접 PyTorch 코드로 구현합니다.
-- **연구에서 배포, 그리고 독자 아키텍처로:** `Korean-llm` 연구를 거쳐 배포용 `Hanok LLM`을 완성해가고 있으며(Hugging Face 임시 배포 및 검증), 다음 목표인 오픈소스 모델 파인튜닝(`KoLoRA`), 멀티모달·Tool Calling, 그리고 **독자적인 모델 구조를 창안해 학술 논문을 집필하는 것**을 향해 달려가고 있습니다. 특히 로드맵 최종 단계인 독자 아키텍처의 가능성을 사전에 확인하고자 **NOVA-LM(50M)**을 선행 테스트 구현했습니다.
+- **연구에서 배포, 그리고 독자 아키텍처로:** `Korean-llm` 연구를 거쳐 배포용 `Hanok LLM`을 완성해가고 있으며(Hugging Face 임시 배포 및 검증), 다음 목표인 오픈소스 모델 파인튜닝(`KoLoRA`), 멀티모달·Tool Calling, 그리고 **독자적인 모델 구조를 창안해 학술 논문을 집필하는 것**을 향해 달려가고 있습니다. 특히 로드맵 최종 단계인 독자 아키텍처의 가능성을 사전에 확인하고자 **NOVA-LM(초기 50M 프로토타입 → 500M 스케일업)**을 선행 테스트 구현했습니다.
 
 ---
 
@@ -112,10 +112,10 @@ flowchart LR
 
 | 단계 | 마일스톤 | 핵심 목표 및 구체적인 작업 내용 | 상태 |
 | :---: | :--- | :--- | :---: |
-| **01** | **Hanok LLM 프로젝트 마무리** | • 연구 성과 기반 배포 파이프라인 최종 점검<br/>• Ollama 연동 및 GGUF 경량 양자화 서빙 안정화<br/>• **Hugging Face Hub에 베이스/베타 모델 임시 릴리스 ([Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base), [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta)) 및 가중치/환경 호환성 검증**<br/>• 한국어 벤치마크 정량 지표 문서화 및 코드베이스 릴리스 | **진행 중 (마무리 및 HF 임시 검증)** |
+| **01** | **Hanok LLM 프로젝트 마무리** | • 연구 성과 기반 배포 파이프라인 최종 점검<br/>• Ollama 연동 및 GGUF 경량 양자화 서빙 안정화<br/>• **Hugging Face Hub 3개 저장소 운영:** 메인 저장소([Hanok-LLM](https://huggingface.co/seoan1024/Hanok-LLM), README·Model Card) 및 테스트 가중치 임시 릴리스([Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base) 1B, [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta) SFT)<br/>• 한국어 벤치마크 정량 지표 문서화 및 코드베이스 릴리스 | **진행 중 (마무리 및 HF 임시 검증)** |
 | **02** | **KoLoRA 프로젝트 착수** | • 오픈소스로 공개된 최신 고사양 파운데이션 모델(Llama 3, Gemma 2 등) 분석<br/>• 한국어 태스크에 특화된 고효율 LoRA / QLoRA 정밀 파인튜닝 파이프라인 구축<br/>• 노트북 환경에서 고사양 모델의 고속 어댑터 훈련 및 서빙 구현 | **다음 프로젝트** |
 | **03** | **고급 AI 기술 연구 및 탑재** | • **독자 토크나이저(Custom Tokenizer):** 한국어 형태소와 문맥 압축률을 극대화한 독자 토크나이저 개발<br/>• **멀티모달(Multimodal Vision):** 텍스트와 시각 정보를 함께 이해하는 비전-언어 통합 모델 실험<br/>• **Tool Calling & 에이전틱 기능:** 외부 API 및 도구를 스스로 판단하고 호출하는 지능형 에이전트 구현 | **기술 확장 목표** |
-| **04** | **새로운 모델 구조 설계 & 논문 발표** | • 기존 Transformer의 계산 복잡도 및 메모리 한계를 극복하는 **독자적인 신경망 아키텍처 설계**<br/>• **[선행 테스트 구현]** 산란 이론(S-Matrix) + Woodbury 병렬 스캔 + Flash-SDPA를 결합한 **하이브리드 초경량 모델 [NOVA-LM (50M)](https://github.com/seoan1024/NOVA-LM) 테스트 구현 완료**<br/>• 실험적 가설 수립, 벤치마크 검증 및 이론적 규명<br/>• **정식 AI 학술 연구 논문(Paper) 집필 및 학회/저널 발표** | **궁극적인 비전<br/>(NOVA-LM 선행 테스트 구현 완료)** |
+| **04** | **새로운 모델 구조 설계 & 논문 발표** | • 기존 Transformer의 계산 복잡도 및 메모리 한계를 극복하는 **독자적인 신경망 아키텍처 설계**<br/>• **[선행 테스트 구현]** 산란 이론(S-Matrix) + Woodbury 병렬 스캔 + Flash-SDPA를 결합한 **하이브리드 모델 [NOVA-LM](https://github.com/seoan1024/NOVA-LM)** 구현 ([HF](https://huggingface.co/seoan1024/NOVA-LM) 초기 50M 코드·문서 공개 및 **500M 스케일업** 버전 고도화)<br/>• 실험적 가설 수립, 벤치마크 검증 및 이론적 규명<br/>• **정식 AI 학술 연구 논문(Paper) 집필 및 학회/저널 발표** | **궁극적인 비전<br/>(NOVA-LM 선행 테스트·스케일업 중)** |
 
 ---
 
@@ -139,9 +139,9 @@ flowchart LR
   <tr>
     <td width="50%" valign="top">
       <h3>🌌 NOVA-LM</h3>
-      <p><strong>아키텍처 실험 (테스트 구현)</strong></p>
-      <p>산란 이론과 Woodbury 스캔을 결합한 독자 하이브리드 초경량(50M) 모델입니다.</p>
-      <a href="https://github.com/seoan1024/NOVA-LM">Repository →</a>
+      <p><strong>아키텍처 실험 (50M → 500M)</strong></p>
+      <p>산란 이론과 Woodbury 스캔을 결합한 독자 하이브리드 모델입니다. (HF 초기 50M 코드 공개)</p>
+      <a href="https://github.com/seoan1024/NOVA-LM">Repository →</a> · <a href="https://huggingface.co/seoan1024/NOVA-LM">HF →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔬 Korean-llm</h3>
@@ -190,20 +190,26 @@ flowchart LR
   - **네이티브 구조:** RMSNorm, RoPE(Rotary Position Embedding), SwiGLU, 가중치 공유(Tied Embeddings), KV-cache 내장
   - **실전 배포 파이프라인:** Hugging Face 호환 변환, GGUF 포맷 양자화 익스포트, **Ollama** 로컬 서비스 배포 지원
   - **온디바이스 최적화:** BF16 혼합 정밀도와 Gradient Checkpointing, 선택적 8-bit AdamW를 도입해 24GB VRAM 환경에 최적화
-- **Hugging Face 임시 배포 및 검증 ([Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base) / [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta)):**
-  - 사전학습 베이스 모델(`seoan1024/Hanok-LLM-Base`, 1,024 토큰 컨텍스트, Llama 계열 CausalLM 아키텍처)과 지시 미세조정 베타 모델(`seoan1024/Hanok-LLM-Beta`)을 Hugging Face에 임시 업로드하여 가중치 정합성 및 배포 환경 호환성을 다각도로 테스트하고 있습니다.
+- **Hugging Face Hub 현황 (총 3개 저장소):**
+  - 📄 **[seoan1024/Hanok-LLM](https://huggingface.co/seoan1024/Hanok-LLM) (메인 저장소):** 정식 가중치 공개 전 단계로, 현재 README와 Model Card 문서가 우선 공개되어 있습니다.
+  - 📦 **[seoan1024/Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base) (임시 테스트):** 사전학습 베이스 모델 테스트 버전 (`LlamaForCausalLM`, 1B, vocab 30,004, context 1,024, `model.safetensors` 4.0GB 업로드)
+  - 🧪 **[seoan1024/Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta) (임시 테스트):** 지시 미세조정(SFT) 베타 테스트 버전 (`model.safetensors` 4GB 업로드)
+  - *참고: `Base`와 `Beta`는 정식 완성본이 아니라 가중치 정합성과 배포 환경 호환성 테스트를 위해 임시 업로드해 둔 상태입니다.*
 
 ### 🌌 3. [NOVA-LM (독자 아키텍처 테스트 구현 프로젝트)](https://github.com/seoan1024/NOVA-LM)
-> **"물리학의 산란 이론과 Woodbury 병렬 스캔, Flash Attention을 결합한 50M 독자 하이브리드 언어모델"**
+> **"물리학의 산란 이론과 Woodbury 병렬 스캔, Flash Attention을 결합한 독자 하이브리드 언어모델 (50M 프로토타입 → 500M 스케일업)"**
 
-- **역할과 배경:** 미래 로드맵의 가장 마지막 단계인 **'독자 모델 구조 창안 및 논문 발표'**를 향한 사전 기술 검증으로, 표준 트랜스포머의 계산 복잡도 및 메모리 병목을 극복하기 위해 **선행 테스트 구현한 초경량(약 50.27M) 모델**입니다.
+- **역할과 배경:** 미래 로드맵의 가장 마지막 단계인 **'독자 모델 구조 창안 및 논문 발표'**를 향한 사전 기술 검증으로, 표준 트랜스포머의 계산 복잡도 및 메모리 병목을 극복하기 위해 **선행 테스트 구현한 하이브리드 모델**입니다.
+- **Hugging Face 공개 및 스케일업 현황 ([seoan1024/NOVA-LM](https://huggingface.co/seoan1024/NOVA-LM)):**
+  - Hugging Face Hub에는 가중치 업로드 전 단계로, 초기 **50M(약 50.27M, vocab 12,288, context 512)** 버전의 코드와 문서(19개 파일)가 공개되어 있습니다.
+  - 이후 아키텍처와 학습 파이프라인을 고도화하여 최신 코드에서는 **500M(500.00M) 규모로 스케일업**한 버전을 다듬고 있습니다.
 - **핵심 아키텍처 및 특징:**
   - **8층 하이브리드 교차 블록:** `NOVA 상태 압축 레이어(짝수층 4개)`와 `Flash-SDPA Causal Attention(홀수층 4개)`을 1:1로 교차 배치하여 장기 문맥 참조력과 메모리 효율을 양립
   - **산란 행렬(S-Matrix) 모델링:** 입력 토큰을 2차원 부분공간으로 직교화(Gram-Schmidt)한 뒤 반사($R$), 투과($T$), 회전($\Phi$) 파라미터를 통해 시계열 상태를 연속 갱신
   - **C++ JIT Woodbury 병렬 스캔:** `@torch.jit.script`로 컴파일된 $2 \times 2$ Woodbury 역행렬 더블링 알고리즘을 도입해 $O(N \log N)$의 고속 병렬 학습 지원
   - **3-Bounce 공진 공동 (Cavity Resonance):** 광학 공진기 원리를 모사하여 상태와 입력 간 3회 상호작용을 순환시켜 초소형 파라미터 대비 깊은 표현력 형성
   - **한국어 최적화 학습 파이프라인:** 12,288 어휘 바이트 BPE 토크나이저 기반으로 한국어 위키백과 사전학습(Pretrain) 및 3종 대화 데이터(`smol-koreantalk`, `KoAlpaca-v1.1a`, `sharegpt-korean`) SFT 지원
-- **로드맵 상의 위치:** 장기 로드맵의 궁극적 비전(마지막 단계)에 해당하는 연구 주제이나, 이론적 구상을 가설에 머무르게 하지 않고 **실제 작동하는 50M 규모의 프로토타입으로 테스트 구현**을 완료했습니다.
+- **로드맵 상의 위치:** 장기 로드맵의 궁극적 비전(마지막 단계)에 해당하는 연구 주제이나, 이론적 구상을 가설에 머무르게 하지 않고 **실제 작동하는 50M 프로토타입(HF 코드·문서 공개)을 거쳐 500M 규모로 스케일업**하며 검증을 이어가고 있습니다.
 
 ### 🌐 4. [03 · KYVO AI · LIVE PRODUCT — Kyvo AI](https://kyvo-ai.vercel.app/)
 > **"대화형 아티팩트 워크스페이스 — 대화로 문서·코드·표·슬라이드 등 6종 결과물을 생성·편집하는 풀스택 AI 워크스페이스"**  
@@ -263,10 +269,10 @@ flowchart LR
 4. **Phase 4: Hanok LLM (연구 기반 배포용 출시 및 HF 임시 공개)**
    - 연구 성과를 결합한 통합 배포용 오픈소스 구축
    - GGUF 양자화 변환 및 Ollama 로컬 서빙 지원으로 실전 활용성 완성
-   - Hugging Face에 `Hanok-LLM-Base` 및 `Hanok-LLM-Beta` 모델을 임시 업로드하여 가중치 정합성 및 배포 환경 검증
-5. **Phase 5: NOVA-LM (독자 하이브리드 아키텍처 선행 테스트 구현)**
-   - 산란 이론(S-Matrix)과 Woodbury 병렬 스캔, Flash Attention을 결합한 50M 초경량 모델 개발
-   - 로드맵 최종 단계(독자 신경망 아키텍처 연구)의 개념 검증을 위해 사전 테스트 구현 완료
+   - Hugging Face에 메인 저장소(`Hanok-LLM`, Model Card)와 가중치 호환성 테스트용 `Hanok-LLM-Base`(1B) · `Hanok-LLM-Beta`(SFT) 임시 업로드 및 검증
+5. **Phase 5: NOVA-LM (독자 하이브리드 아키텍처 선행 테스트 및 스케일업)**
+   - 산란 이론(S-Matrix)과 Woodbury 병렬 스캔, Flash Attention을 결합한 초기 50M(50.27M) 프로토타입 개발 및 Hugging Face 코드·문서 공개
+   - 로드맵 최종 단계(독자 신경망 아키텍처 연구)의 개념 검증을 바탕으로 최신 500M 규모 스케일업 고도화 진행
 
 ---
 
@@ -303,8 +309,10 @@ flowchart LR
 - 🚀 **Hanok LLM (배포용):** [github.com/seoan1024/Hanok-LLM](https://github.com/seoan1024/Hanok-LLM)
 - 🔬 **Korean-llm (연구용):** [github.com/seoan1024/Korean-llm](https://github.com/seoan1024/Korean-llm)
 - 🤗 **Hugging Face Hub:**
-  - 📦 [seoan1024/Hanok-LLM-Base (임시 공개)](https://huggingface.co/seoan1024/Hanok-LLM-Base)
-  - 🧪 [seoan1024/Hanok-LLM-Beta (임시 공개)](https://huggingface.co/seoan1024/Hanok-LLM-Beta)
+  - 📄 [seoan1024/Hanok-LLM (메인 Model Card)](https://huggingface.co/seoan1024/Hanok-LLM)
+  - 📦 [seoan1024/Hanok-LLM-Base (1B Base 가중치 임시 공개)](https://huggingface.co/seoan1024/Hanok-LLM-Base)
+  - 🧪 [seoan1024/Hanok-LLM-Beta (SFT Beta 가중치 임시 공개)](https://huggingface.co/seoan1024/Hanok-LLM-Beta)
+  - 🌌 [seoan1024/NOVA-LM (초기 50M 코드·문서 공개)](https://huggingface.co/seoan1024/NOVA-LM)
   - 🏠 [seoan1024 프로필 메인](https://huggingface.co/seoan1024)
 
 ## 🌐 포트폴리오
@@ -335,15 +343,15 @@ I am a 15-year-old student developer (8th grade / 중학교 2학년) in South Ko
 
 ### Core Projects
 - **🌐 [Kyvo AI](https://kyvo-ai.vercel.app/) (03 · Live Product — Interactive Artifact Workspace):** A full-stack AI workspace generating and editing 6 artifact types (Docs, Code, CSV/Tables, PPT Slides, Charts, Custom Canvas) in real time through conversation. Built with Core & Long-Term Memory, citation-backed web research streaming, and project-level context isolation.
-- **🚀 [Hanok LLM](https://github.com/seoan1024/Hanok-LLM) (Deployment Project):** A modular, deployment-ready native PyTorch stack built on the findings of `Korean-llm`. Features clean package separation, KV-cache inference, GGUF quantization, and Ollama local serving. (Temporarily uploaded to Hugging Face: [Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base) & [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta)).
-- **🌌 [NOVA-LM](https://github.com/seoan1024/NOVA-LM) (Architecture Experiment / Test Implementation):** A 50M ultra-lightweight hybrid Korean language model combining scattering theory (S-Matrix), Woodbury parallel scan ($O(N \log N)$), and Flash-SDPA. Built as an early proof-of-concept test implementation for the ultimate roadmap milestone (Novel Model Architecture).
+- **🚀 [Hanok LLM](https://github.com/seoan1024/Hanok-LLM) (Deployment Project):** A modular, deployment-ready native PyTorch stack built on the findings of `Korean-llm`. Features clean package separation, KV-cache inference, GGUF quantization, and Ollama local serving. (Hugging Face: [Hanok-LLM](https://huggingface.co/seoan1024/Hanok-LLM) main Model Card, plus [Hanok-LLM-Base](https://huggingface.co/seoan1024/Hanok-LLM-Base) 1B & [Hanok-LLM-Beta](https://huggingface.co/seoan1024/Hanok-LLM-Beta) SFT test weights).
+- **🌌 [NOVA-LM](https://github.com/seoan1024/NOVA-LM) (Architecture Experiment / Test Implementation):** A hybrid Korean language model combining scattering theory (S-Matrix), Woodbury parallel scan ($O(N \log N)$), and Flash-SDPA. Initial 50M (~50.27M) code & docs are published on [Hugging Face](https://huggingface.co/seoan1024/NOVA-LM), with the latest codebase scaled up to **500M** as an early proof-of-concept for the ultimate roadmap milestone.
 - **🔬 [Korean-llm](https://github.com/seoan1024/Korean-llm) (Research Project):** An intensive R&D project exploring Korean LLM architecture, subword tokenization, pretraining dynamics, and scaling behavior up to 1B parameters.
 
 ### Future Roadmap
 1. **Finish Hanok LLM (Current):** Stabilize export pipelines, GGUF/Ollama serving, Hugging Face test release, and documentation.
 2. **KoLoRA Project (Next):** Fine-tune high-end open-source foundation models with Korean-specialized LoRA/QLoRA on local hardware.
 3. **Advanced AI Capabilities:** Build a custom Korean tokenizer, integrate Multimodal Vision, and implement Tool Calling / Agentic workflows.
-4. **Novel Architecture & Academic Paper (Ultimate Goal):** Research and design a novel neural network architecture beyond traditional transformers, publishing a formal academic research paper. *(Early 50M prototype tested & implemented via NOVA-LM).*
+4. **Novel Architecture & Academic Paper (Ultimate Goal):** Research and design a novel neural network architecture beyond traditional transformers, publishing a formal academic research paper. *(Early 50M prototype code published on HF & scaled up to 500M via NOVA-LM).*
 
 ### All-in-One Laptop Environment
 **Every stage of the engineering pipeline is conducted on a single high-performance laptop workstation:**
