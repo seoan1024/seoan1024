@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-labelledby="title desc">
+  <title id="title">Project map</title>
+  <desc id="desc">Four connected project cards: Korean LLM research, model training experiments, MoE research, and the Kyvo AI workspace.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#172554"/></linearGradient><linearGradient id="line" x2="1"><stop stop-color="#2dd4bf"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+  <rect width="1100" height="250" rx="22" fill="url(#bg)"/>
+  <text x="36" y="42" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">PROJECT MAP</text><text x="36" y="65" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="13">Research and products connected by hands-on experimentation</text>
+  <path d="M150 145H950" stroke="url(#line)" stroke-width="3" opacity=".75"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g><rect x="36" y="95" width="235" height="112" rx="15" fill="#102b35" stroke="#2dd4bf" stroke-opacity=".7"/><circle cx="58" cy="119" r="5" fill="#2dd4bf"/><text x="74" y="124" fill="#99f6e4" font-size="11" font-weight="700" letter-spacing="1">MODEL RESEARCH</text><text x="54" y="158" fill="#f8fafc" font-size="20" font-weight="700">Hanok-LLM</text><text x="54" y="182" fill="#cbd5e1" font-size="12">Modular Korean LLM experiments</text></g>
+    <g><rect x="305" y="95" width="235" height="112" rx="15" fill="#171f42" stroke="#818cf8" stroke-opacity=".7"/><circle cx="327" cy="119" r="5" fill="#818cf8"/><text x="343" y="124" fill="#c7d2fe" font-size="11" font-weight="700" letter-spacing="1">IMPLEMENTATION</text><text x="323" y="158" fill="#f8fafc" font-size="20" font-weight="700">Korean-llm</text><text x="323" y="182" fill="#cbd5e1" font-size="12">Components, data, training</text></g>
+    <g><rect x="574" y="95" width="235" height="112" rx="15" fill="#281b42" stroke="#c084fc" stroke-opacity=".7"/><circle cx="596" cy="119" r="5" fill="#c084fc"/><text x="612" y="124" fill="#e9d5ff" font-size="11" font-weight="700" letter-spacing="1">ARCHITECTURE RESEARCH</text><text x="592" y="158" fill="#f8fafc" font-size="20" font-weight="700">NOVA-LM · Aether</text><text x="592" y="182" fill="#cbd5e1" font-size="12">Hybrid and sparse expert models</text></g>
+    <g><rect x="843" y="95" width="221" height="112" rx="15" fill="#24203f" stroke="#f0abfc" stroke-opacity=".7"/><circle cx="865" cy="119" r="5" fill="#f0abfc"/><text x="881" y="124" fill="#f5d0fe" font-size="11" font-weight="700" letter-spacing="1">AI PRODUCT</text><text x="861" y="158" fill="#f8fafc" font-size="20" font-weight="700">Kyvo AI</text><text x="861" y="182" fill="#cbd5e1" font-size="12">Conversational artifact workspace</text></g>
+  </g>
+</svg>
