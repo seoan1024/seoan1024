@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Seoan — Student Developer and AI Builder</title>
+  <desc id="desc">A dark blue technology banner with glowing connected nodes and project labels for Korean language models and Kyvo AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#101d3b"/><stop offset="1" stop-color="#25104a"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#4f7cff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <radialGradient id="orb"><stop stop-color="#60a5fa" stop-opacity=".28"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bb7ff" stroke-opacity=".07" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="380" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#grid)"/>
+  <circle cx="1020" cy="120" r="220" fill="url(#orb)" filter="url(#soft)"/>
+  <circle cx="1070" cy="290" r="130" fill="#9d4edd" opacity=".12" filter="url(#soft)"/>
+  <g fill="none" stroke="url(#glow)" stroke-width="2" opacity=".72">
+    <path d="M800 92 900 132 1010 80 1118 137 1068 237 1150 300"/>
+    <path d="M900 132 933 245 1068 237 1118 137M933 245 850 315 1068 237"/>
+    <path d="M1010 80 1020 25M1150 300 1174 210" opacity=".45"/>
+  </g>
+  <g fill="#d9f5ff" stroke="#60a5fa" stroke-width="2">
+    <circle cx="800" cy="92" r="5"/><circle cx="900" cy="132" r="7"/><circle cx="1010" cy="80" r="5"/>
+    <circle cx="1118" cy="137" r="8"/><circle cx="1068" cy="237" r="6"/><circle cx="933" cy="245" r="5"/>
+    <circle cx="850" cy="315" r="4"/><circle cx="1150" cy="300" r="5"/>
+  </g>
+  <rect x="64" y="58" width="54" height="4" rx="2" fill="url(#glow)"/>
+  <text x="64" y="145" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="1">SEOAN <tspan fill="#93c5fd">/</tspan> 서안</text>
+  <text x="67" y="190" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="2">STUDENT DEVELOPER · AI BUILDER · 중학교 3학년</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">
+    <rect x="66" y="236" width="182" height="42" rx="21" fill="#132b4b" stroke="#2dd4bf" stroke-opacity=".6"/><circle cx="88" cy="257" r="5" fill="#2dd4bf"/><text x="104" y="262" fill="#d9faff">KOREAN LLM RESEARCH</text>
+    <rect x="262" y="236" width="170" height="42" rx="21" fill="#1c2450" stroke="#818cf8" stroke-opacity=".7"/><circle cx="284" cy="257" r="5" fill="#818cf8"/><text x="300" y="262" fill="#e0e7ff">AI WORKSPACE</text>
+    <rect x="446" y="236" width="174" height="42" rx="21" fill="#2a1948" stroke="#c084fc" stroke-opacity=".7"/><circle cx="468" cy="257" r="5" fill="#c084fc"/><text x="484" y="262" fill="#f3e8ff">BUILD · LEARN · SHARE</text>
+  </g>
+  <text x="67" y="331" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Curious about how things work. Building projects one experiment at a time.</text>
+  <path d="M64 358H1136" stroke="url(#glow)" stroke-opacity=".48"/>
+</svg>
